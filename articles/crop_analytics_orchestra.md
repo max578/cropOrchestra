@@ -133,17 +133,17 @@ status <- cao_status()
 #> Crop Analytics Orchestra -- status at freeze 2026-09-02 
 #>   0 matching, 15 drifted, 0 missing (of 15 members)
 #> 
-#>   [I] flexyBayes           frozen 0.10.0     installed 0.18.1     (core) 
-#>   [I] PESTO                frozen 0.10.1     installed 0.11.1.9000 (core) 
+#>   [I] flexyBayes           frozen 0.10.0     installed 0.21.2     (core) 
+#>   [I] PESTO                frozen 0.10.1     installed 0.12.0     (core) 
 #>   [I] kernR                frozen 0.8.2      installed 0.10.0.9000 (core) 
 #>   [I] apsimR               frozen 0.3.0      installed 0.3.2.9000 (core) 
 #>   [I] quorum               frozen 0.1.0      installed 0.1.0.9000 (core) 
 #>   [I] terroir              frozen 0.2.0      installed 0.4.0.9000 (core) 
-#>   [I] masque               frozen 0.11.0     installed 0.15.0     (core) 
+#>   [I] masque               frozen 0.11.0     installed 0.18.0     (core) 
 #>   [I] decideR              frozen 0.1.0      installed 0.3.1.9000 (core) 
 #>   [I] grainPlan            frozen 0.1.1      installed 0.2.1.9000 (core) 
 #>   [I] gpfield              frozen 0.3.0      installed 0.4.1.9000 (supporting) 
-#>   [I] kalmix               frozen 0.5.0      installed 0.6.0.9000 (supporting) 
+#>   [I] kalmix               frozen 0.5.0      installed 0.7.0      (supporting) 
 #>   [I] koine                frozen 0.3.0      installed 0.3.1.9000 (supporting) 
 #>   [I] proxymix             frozen 0.15.2     installed 0.17.0     (supporting) 
 #>   [I] optimix              frozen 0.1.0      installed 0.2.0.9000 (supporting) 
@@ -267,13 +267,13 @@ install as if the roster installs in full today.
 On the machine this vignette was rendered on, 0 members match their
 frozen version exactly and 0 are missing. 15 members have drifted ahead
 of its frozen version rather than behind it: flexyBayes (frozen 0.10.0,
-installed 0.18.1), PESTO (frozen 0.10.1, installed 0.11.1.9000), kernR
+installed 0.21.2), PESTO (frozen 0.10.1, installed 0.12.0), kernR
 (frozen 0.8.2, installed 0.10.0.9000), apsimR (frozen 0.3.0, installed
 0.3.2.9000), quorum (frozen 0.1.0, installed 0.1.0.9000), terroir
 (frozen 0.2.0, installed 0.4.0.9000), masque (frozen 0.11.0, installed
-0.15.0), decideR (frozen 0.1.0, installed 0.3.1.9000), grainPlan (frozen
+0.18.0), decideR (frozen 0.1.0, installed 0.3.1.9000), grainPlan (frozen
 0.1.1, installed 0.2.1.9000), gpfield (frozen 0.3.0, installed
-0.4.1.9000), kalmix (frozen 0.5.0, installed 0.6.0.9000), koine (frozen
+0.4.1.9000), kalmix (frozen 0.5.0, installed 0.7.0), koine (frozen
 0.3.0, installed 0.3.1.9000), proxymix (frozen 0.15.2, installed
 0.17.0), optimix (frozen 0.1.0, installed 0.2.0.9000), cdzoo (frozen
 0.2.0, installed 0.2.0.9000).
@@ -352,13 +352,13 @@ than typed by hand.
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.5 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -376,25 +376,25 @@ sessionInfo()
 #> [1] cropOrchestra_0.1.2.9000
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] sass_0.4.10          generics_0.1.4       apsimR_0.3.2.9000   
+#>  [1] sass_0.5.0           generics_0.1.4       apsimR_0.3.2.9000   
 #>  [4] decideR_0.3.1.9000   digest_0.6.39        magrittr_2.0.5      
-#>  [7] evaluate_1.0.5       grid_4.6.1           RColorBrewer_1.1-3  
+#>  [7] evaluate_1.0.5       grid_4.6.2           RColorBrewer_1.1-3  
 #> [10] koine_0.3.1.9000     fastmap_1.2.0        jsonlite_2.0.0      
-#> [13] kernR_0.10.0.9000    PESTO_0.11.1.9000    scales_1.4.0        
-#> [16] quorum_0.1.0.9000    textshaping_1.0.5    jquerylib_0.1.4     
+#> [13] kernR_0.10.0.9000    PESTO_0.12.0         scales_1.4.0        
+#> [16] quorum_0.1.0.9000    textshaping_1.1.0    jquerylib_0.1.4     
 #> [19] cli_3.6.6            rlang_1.3.0          cdzoo_0.2.0.9000    
 #> [22] withr_3.0.3          cachem_1.1.0         yaml_2.3.12         
-#> [25] otel_0.2.0           optimix_0.2.0.9000   tools_4.6.1         
-#> [28] terroir_0.4.0.9000   flexyBayes_0.18.1    dplyr_1.2.1         
-#> [31] ggplot2_4.0.3        kalmix_0.6.0.9000    vctrs_0.7.3         
+#> [25] otel_0.3.0           optimix_0.2.0.9000   tools_4.6.2         
+#> [28] terroir_0.4.0.9000   flexyBayes_0.21.2    dplyr_1.2.1         
+#> [31] ggplot2_4.0.5        kalmix_0.7.0         vctrs_0.7.4         
 #> [34] R6_2.6.1             grainPlan_0.2.1.9000 lifecycle_1.0.5     
-#> [37] gpfield_0.4.1.9000   fs_2.1.0             ragg_1.5.2          
+#> [37] gpfield_0.4.1.9000   fs_2.1.0             ragg_1.6.0          
 #> [40] pkgconfig_2.0.3      desc_1.4.3           pkgdown_2.2.1       
 #> [43] pillar_1.11.1        bslib_0.12.0         gtable_0.3.6        
 #> [46] glue_1.8.1           data.table_1.18.6.1  proxymix_0.17.0     
-#> [49] Rcpp_1.1.2           systemfonts_1.3.2    xfun_0.62           
+#> [49] Rcpp_1.1.2           systemfonts_1.3.6    xfun_0.63           
 #> [52] tibble_3.3.1         tidyselect_1.2.1     knitr_1.52          
-#> [55] farver_2.1.2         masque_0.15.0        htmltools_0.5.9     
-#> [58] labeling_0.4.3       rmarkdown_2.32       compiler_4.6.1      
-#> [61] S7_0.2.2
+#> [55] farver_2.1.2         masque_0.18.0        htmltools_0.5.9     
+#> [58] labeling_0.4.3       rmarkdown_2.32       compiler_4.6.2      
+#> [61] S7_1.0.1
 ```
